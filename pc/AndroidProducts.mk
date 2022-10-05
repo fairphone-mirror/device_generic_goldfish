@@ -16,6 +16,3 @@
 
 PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/sdk_pc_x86_64.mk \
-
-COMMON_LUNCH_CHOICES := \
-    sdk_pc_x86_64-userdebug \
